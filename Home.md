@@ -1,35 +1,24 @@
-# Resources List
+# 任务管理
 
-# Development
+## 新增任务
 
-## Server
+<img width="1623" alt="image" src="https://github.com/madneal/gshark/assets/12164075/14bb0d22-7ebf-4fab-88b8-9033f1b2fdef">
 
-``` 
-git clone https://github.com/madneal/gshark.git
+通过新增任务，可以创建不同类型的任务。每种任务任务类型只能创建一个任务。可以控制任务的启动和停止。
 
-cd server
+<img width="995" alt="image" src="https://github.com/madneal/gshark/assets/12164075/421f7b59-94e4-447b-9070-db605563faf6">
 
-go mod tidy
+添加相应的任务之前，应该确保你已经创建对应扫描的 token 已经相应的规则。比如需要启动 `github` 类型任务，那应该创建 `github` 的 token 以及 `github` 类型的 rule。
 
-mv config-temp.yaml config.yaml
+# 规则管理
 
-go build
+<img width="1486" alt="image" src="https://github.com/madneal/gshark/assets/12164075/3c11db3e-2d5a-43e1-a912-07c4e1917e21">
 
-./gshark web
-```
+<img width="1009" alt="image" src="https://github.com/madneal/gshark/assets/12164075/f31d06f8-79fc-4487-ac3b-a32b706326dd">
 
-If you want to set up the scan service, please run:
+通过规则管理，可以进行扫描规则的配置。亦可以通过规则导入功能，实现规则的批量导入。
 
-```
-./gshark scan
-```
+# 权限管理
 
-## Web 
+GShark 的权限管理包括前端的菜单权限以及 API 的权限。
 
-```
-cd ../web
-
-npm install
-
-npm run serve
-```
