@@ -1,6 +1,6 @@
 # 快速使用
 
-通过 Docker 可以实现服务的快速运行。
+通过 Docker 可以实现服务的快速运行。为了实现 Docker MySql 数据的持久化，会在项目文件夹生成 `mysql` 文件夹用于保存 MySql 数据库文件。
 
 ```
 docker-compose build && docker-compose up
