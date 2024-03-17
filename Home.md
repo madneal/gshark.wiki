@@ -1,3 +1,11 @@
+# 快速使用
+
+通过 Docker 可以实现服务的快速运行。
+
+```
+docker-compose build && docker-compose up
+```
+
 # 特性
 
 ## proxy
